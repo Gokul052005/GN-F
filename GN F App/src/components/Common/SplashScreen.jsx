@@ -34,15 +34,16 @@ const SplashScreen = ({ onFinish }) => {
                 }}
                 style={{ textAlign: 'center' }}
             >
-                <h1 style={{
-                    fontSize: '4rem',
-                    fontWeight: 900,
-                    color: 'var(--primary)',
-                    letterSpacing: '0.2em',
-                    textShadow: '0 0 30px rgba(16, 185, 129, 0.3)'
-                }}>
-                    GN F
-                </h1>
+                <img
+                    src="/logo.png"
+                    alt="GN F Logo"
+                    style={{
+                        width: '180px',
+                        height: 'auto',
+                        marginBottom: '1rem',
+                        filter: 'drop-shadow(0 0 20px rgba(16, 185, 129, 0.2))'
+                    }}
+                />
                 <p style={{
                     color: 'var(--text-secondary)',
                     marginTop: '1rem',

@@ -46,7 +46,11 @@ const LoginForm = () => {
                 style={{ width: '100%', maxWidth: '400px', padding: '2.5rem' }}
             >
                 <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
-                    <h1 style={{ fontSize: '2.5rem', fontWeight: 800, color: 'var(--primary)', marginBottom: '0.5rem' }}>GN F</h1>
+                    <img
+                        src="/logo.png"
+                        alt="GN F Logo"
+                        style={{ width: '100px', height: 'auto', marginBottom: '1rem' }}
+                    />
                     <p style={{ color: 'var(--text-secondary)' }}>Family Finance Reimagined</p>
                 </div>
 
