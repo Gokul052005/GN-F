@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "id": "admin_user",
+      "email": "family@example.com",
+      "password": "password",
+      "name": "Admin",
+      "familyId": "family_123"
+    },
+    {
+      "id": "user_1qwwoyjjf",
+      "email": "krsg9360@gmail.com",
+      "password": "0987654321",
+      "name": "krsg9360",
+      "familyId": "family_123"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "1770061580214",
+      "type": "expense",
+      "name": "milk",
+      "amount": "22",
+      "category": "Groceries",
+      "date": "2026-02-03",
+      "userId": "user_1qwwoyjjf",
+      "userName": "krsg9360",
+      "familyId": "family_123",
+      "createdAt": "2026-02-02T19:46:20.214Z"
+    },
+    {
+      "id": "1770062168552",
+      "type": "expense",
+      "name": "food",
+      "amount": "175",
+      "category": "Health",
+      "date": "2026-02-03",
+      "userId": "user_1qwwoyjjf",
+      "userName": "krsg9360",
+      "familyId": "family_123",
+      "createdAt": "2026-02-02T19:56:08.552Z"
+    }
+  ],
+  "sessions": []
+}
